@@ -1,0 +1,22 @@
+@import "tailwindcss";
+body{
+    font-family: "Lexend", sans-serif;
+}
+
+@theme{
+    --color-primary: #f80f0f;
+}
+@layer components{
+    .button{
+        color:#fff;
+        background-color: #f80f0f;
+        padding: 14px 24px; 
+        border-radius: 50px; 
+        transition: all;
+        cursor: pointer;
+    }
+
+    .button:hover{
+        background-color: #00c41a;
+    }
+}
